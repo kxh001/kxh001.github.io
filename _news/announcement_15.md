@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-I reunited with Michael to create a 2-minute-30-second horror sci-fi short film, [Dreamcatcher Hotel](https://devpost.com/software/dreamcatcher-hotel?ref_content=user-portfolio&ref_feature=in_progress). Watch it now and leave likes or comments!
+Michael and I created [Dreamcatcher Hotel](https://devpost.com/software/dreamcatcher-hotel?ref_content=user-portfolio&ref_feature=in_progress), a two-and-a-half-minute horror sci-fi short film.

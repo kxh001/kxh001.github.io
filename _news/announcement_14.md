@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-I’m excited to share that I’ve started a new role as a Video GenAI Researcher at BayArea, where work with [Emmy Winners](https://www.tomerrousso.com/) to explore GenAI-powered filmmaking workflows that incorporate real actors. Looking forward to this journey and the creative possibilities ahead!
+I joined a Bay Area team as a Video GenAI Researcher, working with [Emmy-winning filmmakers](https://www.tomerrousso.com/) on generative filmmaking workflows with real actors.

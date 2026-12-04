@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-PhD defense complete!! Doctor status unlocked 🍻
+I successfully defended my Ph.D. at UC Riverside.

@@ -1,72 +1,70 @@
 ---
 layout: default
 ---
-<div class="post">
-  <header class="post-header">
-    <h1 class="post-title">
-      {% if site.title == 'blank' %}
-        <span class="font-weight-bold">{{ site.first_name }}</span> {{ site.middle_name }}
+<div class="post researcher-home">
+  <section class="intro-grid" aria-labelledby="profile-title">
+    <div class="intro-copy">
+      <p class="eyebrow">Generative models · Interactive intelligence</p>
+      <h1 id="profile-title">
+        {{ site.first_name }}
         {{ site.last_name }}
-      {% else %}
-        {{ site.title }}
-      {% endif %}
-    </h1>
-    <p class="desc">{{ page.subtitle }}</p>
-  </header>
-
-  <article>
-    {% if page.profile %}
-      <div class="profile float-{% if page.profile.align == 'left' %}left{% else %}right{% endif %}">
-        {% if page.profile.image %}
-          {% assign profile_image_path = page.profile.image | prepend: 'assets/img/' %}
-          {% if page.profile.image_circular %}
-            {% assign profile_image_class = 'img-fluid z-depth-1 rounded-circle' %}
-          {% else %}
-            {% assign profile_image_class = 'img-fluid z-depth-1
-      rounded' %}
-          {% endif %}
-          {% capture sizes %}(min-width: {{ site.max_width }}) {{ site.max_width | minus: 30 | times: 0.3}}px, (min-width: 576px)
-      30vw, 95vw"{% endcapture %}
-          {%
-            include figure.liquid loading="eager" path=profile_image_path class=profile_image_class sizes=sizes alt=page.profile.image
-            cache_bust=true
-          %}
-        {% endif %}
-        {% if page.profile.more_info %}
-          <div class="more-info">{{ page.profile.more_info }}</div>
-        {% endif %}
-
-        <!-- Social -->
-        {% if page.social %}
-          <div class="social">
-            <div class="contact-icons small-icons">{% include social.liquid %}</div>
-          </div>
-        {% endif %}
+      </h1>
+      <p class="profile-role">
+        Senior Machine Learning Research Engineer <span>at Apple <span class="apple-mark" aria-hidden="true"></span></span>
+      </p>
+      <div class="intro-bio">{{ content }}</div>
+      <nav class="profile-links" aria-label="Contact and research profiles">
+        <a href="mailto:{{ site.data.socials.email | encode_email }}">Email</a>
+        <a href="https://scholar.google.com/citations?user={{ site.data.socials.scholar_userid }}">Google Scholar</a>
+        <a href="https://github.com/{{ site.data.socials.github_username }}">GitHub</a>
+        <a href="https://www.linkedin.com/in/{{ site.data.socials.linkedin_username }}/">LinkedIn</a>
+        <a href="https://twitter.com/{{ site.data.socials.x_username }}">X</a>
+      </nav>
+    </div>
+    {% if page.profile.image %}
+      <figure class="profile-portrait">
+        <img
+          src="{{ page.profile.image | prepend: '/assets/img/' | relative_url }}"
+          alt="Portrait of {{ site.first_name }} {{ site.last_name }}"
+          width="440"
+          height="520"
+          fetchpriority="high"
+        >
+        <figcaption>Hello / 你好</figcaption>
+      </figure>
+    {% endif %}
+  </section>
+  {% if page.selected_papers %}
+    <section class="home-section" id="research" aria-labelledby="research-title">
+      <div class="section-heading">
+        <h2 id="research-title">Selected research</h2>
+        <a href="{{ '/publications/' | relative_url }}">All publications</a>
       </div>
-    {% endif %}
-
-    <div class="clearfix">{{ content }}</div>
-
-    <!-- News -->
-    {% if page.announcements and page.announcements.enabled %}
-      <h2>
-        <a href="{{ '/news/' | relative_url }}" style="color: inherit">news</a>
-      </h2>
-      {% include news.liquid limit=true %}
-    {% endif %}
-
-    <!-- Latest posts -->
-    {% if page.latest_posts and page.latest_posts.enabled %}
-      <h2>
-        <a href="{{ '/blog/' | relative_url }}" style="color: inherit">latest posts</a>
-      </h2>
-      {% include latest_posts.liquid %}
-    {% endif %}
-
-    <!-- Selected papers -->
-    {% if page.selected_papers %}
-      <h2>selected publications</h2>
+      <p class="section-intro">Understanding how generative models work, how they compose concepts, and how to train them efficiently.</p>
       {% include selected_papers.liquid %}
-    {% endif %}
-  </article>
+      <p class="equal-contribution">* Equal contribution.</p>
+    </section>
+  {% endif %}
+  {% if page.announcements and page.announcements.enabled %}
+    <section class="home-section" aria-labelledby="updates-title">
+      <div class="section-heading">
+        <h2 id="updates-title">Recent updates</h2>
+        <a href="{{ '/news/' | relative_url }}">All updates</a>
+      </div>
+      {% include news.liquid limit=true %}
+    </section>
+  {% endif %}
+  {% if page.latest_posts and page.latest_posts.enabled %}
+    <section class="home-section" aria-labelledby="writing-title">
+      <h2 id="writing-title">Writing</h2>
+      {% include latest_posts.liquid %}
+    </section>
+  {% endif %}
+  <section class="home-section beyond-research" aria-labelledby="beyond-title">
+    <h2 id="beyond-title">Beyond research</h2>
+    <p>
+      Earlier in my career, I studied EEG signals for brain–computer interfaces. Outside of research, I enjoy exploring food,
+      <a href="{{ '/sketch/' | relative_url }}">sketching</a>, and visiting museums.
+    </p>
+  </section>
 </div>
