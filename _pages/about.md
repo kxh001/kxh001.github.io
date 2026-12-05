@@ -24,7 +24,7 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I work at the intersection of **generative AI and interactive intelligence (creative design)**. My current research interests center on **interactive generative models**, **small and efficient generative models**, and **energy-based models**. I aim to make generation more controllable, interpretable, and practical for creative use.
+I work at the intersection of **generative AI and interactive intelligence (creative design)**. My current research interests center on **interactive generative models**, **compact and efficient generative models**, and **energy-based models**. I aim to make generation more controllable, interpretable, and practical for creative use.
 
 These interests build on my work in diffusion models and information theory. [Information-Theoretic Diffusion](https://arxiv.org/abs/2302.03792) connects denoising with likelihood estimation, while [information decomposition](https://arxiv.org/abs/2310.07972) reveals how text concepts shape image content. My experience spans large-scale pre-training, post-training, and compositional image and video generation.
 
