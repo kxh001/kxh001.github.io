@@ -9,16 +9,9 @@ ninja.data = [{
     handler: () => {
       window.location.href = "/";
     },
-  },{id: "nav-cv",
-          title: "cv",
-          description: "",
-          section: "Navigation",
-          handler: () => {
-            window.location.href = "/cv/";
-          },
-        },{id: "nav-sketch",
-          title: "sketch",
-          description: "",
+  },{id: "nav-sketch",
+          title: "Sketch",
+          description: "Sketches, portraits, and characters.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/sketch/";
@@ -91,23 +84,23 @@ ninja.data = [{
           section: "News",},{id: "news-i-am-honored-to-receive-the-dissertation-completion-fellowship-award-from-ucr",
           title: 'I am honored to receive the Dissertation Completion Fellowship Award from UCR! 🎉...',
           description: "",
-          section: "News",},{id: "news-i-delivered-a-20-minute-presentation-at-socams-had-the-pleasure-of-attending-many-insightful-talks-and-came-away-convinced-that-the-real-agi-still-has-a-way-to-go",
-          title: 'I delivered a 20-minute presentation at SOCAMS ☕, had the pleasure of attending...',
+          section: "News",},{id: "news-i-presented-my-research-in-a-20-minute-talk-at-socams-and-enjoyed-discussions-with-the-southern-california-machine-learning-community",
+          title: 'I presented my research in a 20-minute talk at SOCAMS and enjoyed discussions...',
           description: "",
-          section: "News",},{id: "news-phd-defense-complete-doctor-status-unlocked",
-          title: 'PhD defense complete!! Doctor status unlocked 🍻',
+          section: "News",},{id: "news-i-successfully-defended-my-ph-d-at-uc-riverside",
+          title: 'I successfully defended my Ph.D. at UC Riverside.',
           description: "",
-          section: "News",},{id: "news-i-m-excited-to-share-that-i-ve-started-a-new-role-as-a-video-genai-researcher-at-bayarea-where-work-with-emmy-winners-to-explore-genai-powered-filmmaking-workflows-that-incorporate-real-actors-looking-forward-to-this-journey-and-the-creative-possibilities-ahead",
-          title: 'I’m excited to share that I’ve started a new role as a Video...',
+          section: "News",},{id: "news-i-joined-a-bay-area-team-as-a-video-genai-researcher-working-with-emmy-winning-filmmakers-on-generative-filmmaking-workflows-with-real-actors",
+          title: 'I joined a Bay Area team as a Video GenAI Researcher, working with...',
           description: "",
-          section: "News",},{id: "news-i-reunited-with-michael-to-create-a-2-minute-30-second-horror-sci-fi-short-film-dreamcatcher-hotel-watch-it-now-and-leave-likes-or-comments",
-          title: 'I reunited with Michael to create a 2-minute-30-second horror sci-fi short film, Dreamcatcher...',
+          section: "News",},{id: "news-michael-and-i-created-dreamcatcher-hotel-a-two-and-a-half-minute-horror-sci-fi-short-film",
+          title: 'Michael and I created Dreamcatcher Hotel, a two-and-a-half-minute horror sci-fi short film.',
           description: "",
-          section: "News",},{id: "news-i-wrote-a-new-blog-style-note-on-diffusion-models-from-an-information-theoretic-perspective-discussing-denoising-likelihood-estimation-energy-and-why-density-estimation-may-matter-for-future-interactive-generative-models",
-          title: 'I wrote a new blog-style note on diffusion models from an information-theoretic perspective,...',
+          section: "News",},{id: "news-new-research-note-diffusion-as-a-density-estimator-connecting-denoising-likelihood-estimation-and-energy-through-information-theory",
+          title: 'New research note: Diffusion as a Density Estimator, connecting denoising, likelihood estimation, and...',
           description: "",
-          section: "News",},{id: "news-a-new-chapter-begins-i-ve-joined-apple-to-work-at-the-intersection-of-generative-ai-and-creativity-building-technologies-that-empower-artists-and-designers-i-m-also-excited-to-continue-exploring-research-collaborations-across-industry-and-academia",
-          title: 'A new chapter begins: I’ve joined Apple  to work at the intersection...',
+          section: "News",},{id: "news-i-joined-apple-as-a-machine-learning-research-engineer-working-at-the-intersection-of-generative-ai-and-design",
+          title: 'I joined Apple as a Machine Learning Research Engineer, working at the intersection...',
           description: "",
           section: "News",},{id: "projects-project-1",
           title: 'project 1',
@@ -189,30 +182,4 @@ ninja.data = [{
         handler: () => {
           window.open("https://twitter.com/xk_theo7", "_blank");
         },
-      },{
-      id: 'light-theme',
-      title: 'Change theme to light',
-      description: 'Change the theme of the site to Light',
-      section: 'Theme',
-      handler: () => {
-        setThemeSetting("light");
-      },
-    },
-    {
-      id: 'dark-theme',
-      title: 'Change theme to dark',
-      description: 'Change the theme of the site to Dark',
-      section: 'Theme',
-      handler: () => {
-        setThemeSetting("dark");
-      },
-    },
-    {
-      id: 'system-theme',
-      title: 'Use system default theme',
-      description: 'Change the theme of the site to System Default',
-      section: 'Theme',
-      handler: () => {
-        setThemeSetting("system");
-      },
-    },];
+      },];
