@@ -7,31 +7,43 @@ layout: default
       <p class="eyebrow">Generative models · Interactive intelligence</p>
       <h1 id="profile-title">
         {{ site.first_name }}
-        {{ site.last_name }}
+        <span class="name-tail">(Theo) {{ site.last_name }}</span>
       </h1>
       <p class="profile-role">
         Senior Machine Learning Research Engineer <span>at Apple <span class="apple-mark" aria-hidden="true"></span></span>
       </p>
       <div class="intro-bio">{{ content }}</div>
-      <nav class="profile-links" aria-label="Contact and research profiles">
-        <a href="mailto:{{ site.data.socials.email | encode_email }}">Email</a>
-        <a href="https://scholar.google.com/citations?user={{ site.data.socials.scholar_userid }}">Google Scholar</a>
-        <a href="https://github.com/{{ site.data.socials.github_username }}">GitHub</a>
-        <a href="https://www.linkedin.com/in/{{ site.data.socials.linkedin_username }}/">LinkedIn</a>
-        <a href="https://twitter.com/{{ site.data.socials.x_username }}">X</a>
-      </nav>
     </div>
     {% if page.profile.image %}
-      <figure class="profile-portrait">
+      <div class="profile-portrait">
         <img
           src="{{ page.profile.image | prepend: '/assets/img/' | relative_url }}"
-          alt="Portrait of {{ site.first_name }} {{ site.last_name }}"
+          alt="Portrait of {{ site.first_name }} (Theo) {{ site.last_name }}"
           width="440"
           height="520"
           fetchpriority="high"
         >
-        <figcaption>Hello / 你好</figcaption>
-      </figure>
+        <nav class="profile-links" aria-label="Contact and research profiles">
+          <a href="mailto:{{ site.data.socials.email | encode_email }}" aria-label="Email" title="Email"
+            ><i class="fa-solid fa-envelope" aria-hidden="true"></i
+          ></a>
+          <a
+            href="https://scholar.google.com/citations?user={{ site.data.socials.scholar_userid }}"
+            aria-label="Google Scholar"
+            title="Google Scholar"
+            ><i class="ai ai-google-scholar" aria-hidden="true"></i
+          ></a>
+          <a href="https://github.com/{{ site.data.socials.github_username }}" aria-label="GitHub" title="GitHub"
+            ><i class="fa-brands fa-github" aria-hidden="true"></i
+          ></a>
+          <a href="https://www.linkedin.com/in/{{ site.data.socials.linkedin_username }}/" aria-label="LinkedIn" title="LinkedIn"
+            ><i class="fa-brands fa-linkedin" aria-hidden="true"></i
+          ></a>
+          <a href="https://twitter.com/{{ site.data.socials.x_username }}" aria-label="X" title="X"
+            ><i class="fa-brands fa-x-twitter" aria-hidden="true"></i
+          ></a>
+        </nav>
+      </div>
     {% endif %}
   </section>
   {% if page.selected_papers %}
@@ -40,7 +52,7 @@ layout: default
         <h2 id="research-title">Selected research</h2>
         <a href="{{ '/publications/' | relative_url }}">All publications</a>
       </div>
-      <p class="section-intro">Understanding how generative models work, how they compose concepts, and how to train them efficiently.</p>
+      <p class="section-intro">Information-theoretic foundations, interpretable generation, and efficient diffusion training.</p>
       {% include selected_papers.liquid %}
       <p class="equal-contribution">* Equal contribution.</p>
     </section>

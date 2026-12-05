@@ -69,11 +69,14 @@ footer.sticky-bottom {
   margin: 0 0 1rem;
 }
 .researcher-home h1 {
-  font-size: clamp(2.6rem, 4.5vw, 3.8rem);
+  font-size: clamp(2.35rem, 4vw, 3.45rem);
   font-weight: 600;
   line-height: 1.12;
   letter-spacing: -0.05em;
   margin-bottom: 1rem;
+}
+.researcher-home .name-tail {
+  white-space: nowrap;
 }
 .profile-role {
   font-size: 1.0625rem;
@@ -118,23 +121,31 @@ footer.sticky-bottom {
   object-position: center 42%;
   border-radius: 4px;
 }
-.profile-portrait figcaption {
-  font-size: 0.875rem;
-  color: var(--global-text-color-light);
-  padding-top: 0.7rem;
-  text-align: right;
-}
 .profile-links {
   display: flex;
-  flex-wrap: wrap;
-  gap: 0.5rem 1.35rem;
-  margin-top: 1.5rem;
+  flex-wrap: nowrap;
+  justify-content: center;
+  gap: 0.15rem;
+  margin-top: 0.8rem;
 }
 .profile-links a {
-  font-size: 0.875rem;
-  font-weight: 600;
-  border-bottom: 1px solid var(--global-divider-color);
-  padding: 0.25rem 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  font-size: 1.4rem;
+  line-height: 1;
+  color: var(--global-theme-color);
+  border-radius: 4px;
+  text-decoration: none;
+  transition:
+    color 150ms ease,
+    background-color 150ms ease;
+}
+.profile-links a:hover {
+  color: var(--global-hover-color);
+  background-color: #edf3f6;
 }
 .home-section {
   border-top: 1px solid var(--global-divider-color);
@@ -296,20 +307,14 @@ footer.sticky-bottom {
   }
   .profile-portrait {
     grid-row: 1;
-    display: flex;
-    align-items: end;
-    gap: 1rem;
     margin: 0;
-    max-width: none;
+    max-width: 15rem;
     justify-self: start;
   }
   .profile-portrait img {
-    width: clamp(6rem, 24vw, 8rem);
+    width: clamp(9rem, 40vw, 11rem);
     height: auto;
-    flex: 0 0 auto;
-  }
-  .profile-portrait figcaption {
-    text-align: left;
+    margin-inline: auto;
   }
   .eyebrow {
     font-size: 0.75rem;

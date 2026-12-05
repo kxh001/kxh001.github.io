@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-I joined Apple as a Machine Learning Research Engineer, working at the intersection of generative AI and design.
+I joined Apple as a Senior Machine Learning Research Engineer, working at the intersection of generative AI and design.
