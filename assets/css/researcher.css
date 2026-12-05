@@ -106,7 +106,8 @@ footer.sticky-bottom {
 .intro-bio .company-inline {
   display: inline-flex;
   align-items: center;
-  gap: 0.3rem;
+  gap: 0.25em;
+  color: var(--global-theme-color);
   vertical-align: middle;
   white-space: nowrap;
   text-decoration: none;
@@ -115,15 +116,12 @@ footer.sticky-bottom {
 .company-inline img {
   display: inline-block;
   width: auto;
-  height: 1.3rem;
+  height: 1em;
   object-fit: contain;
 }
-.company-sony img {
-  filter: brightness(0);
-}
 .company-adobe img {
-  width: 1.5rem;
-  height: 1.5rem;
+  width: 1em;
+  height: 1em;
 }
 .intro-copy {
   min-width: 0;
