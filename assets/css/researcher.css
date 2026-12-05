@@ -103,6 +103,28 @@ footer.sticky-bottom {
   text-decoration-color: var(--global-divider-color);
   text-underline-offset: 4px;
 }
+.intro-bio .company-inline {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  vertical-align: middle;
+  white-space: nowrap;
+  text-decoration: none;
+  font-weight: 600;
+}
+.company-inline img {
+  display: inline-block;
+  width: auto;
+  height: 1.3rem;
+  object-fit: contain;
+}
+.company-sony img {
+  filter: brightness(0);
+}
+.company-adobe img {
+  width: 1.5rem;
+  height: 1.5rem;
+}
 .intro-copy {
   min-width: 0;
 }
@@ -309,7 +331,7 @@ footer.sticky-bottom {
     grid-row: 1;
     margin: 0;
     max-width: 15rem;
-    justify-self: start;
+    justify-self: center;
   }
   .profile-portrait img {
     width: clamp(9rem, 40vw, 11rem);
